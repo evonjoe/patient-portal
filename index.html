@@ -1,0 +1,372 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Portal - Semen Analysis Report</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #8B0000; /* Dark red matching the logo's motif */
+            --bg-color: #f4f7f6;
+            --card-bg: #ffffff;
+            --text-main: #333333;
+            --text-muted: #666666;
+            --border-color: #e2e8f0;
+            --success-bg: #def7ec;
+            --success-text: #03543f;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 0;
+            line-height: 1.5;
+        }
+
+        /* Top Navigation / Header */
+        .portal-header {
+            background-color: var(--card-bg);
+            padding: 15px 40px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 2px solid var(--secondary-color);
+        }
+
+        .logo-container img {
+            max-height: 50px;
+            display: block;
+        }
+
+        .portal-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        /* Main Content Container */
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .report-header {
+            margin-bottom: 25px;
+        }
+
+        .report-header h1 {
+            font-size: 24px;
+            color: var(--primary-color);
+            margin: 0 0 5px 0;
+        }
+
+        /* Cards and Grids */
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+            border: 1px solid var(--border-color);
+            margin-bottom: 20px;
+        }
+
+        .card h3 {
+            margin-top: 0;
+            margin-bottom: 15px;
+            font-size: 16px;
+            color: var(--primary-color);
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Lists for Info Sections */
+        .info-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .info-list li {
+            margin-bottom: 10px;
+            font-size: 14px;
+            display: flex;
+        }
+
+        .info-list strong {
+            width: 180px;
+            flex-shrink: 0;
+            color: var(--text-muted);
+            font-weight: 600;
+        }
+
+        .info-list span.checkbox {
+            margin-right: 15px;
+            font-size: 15px;
+        }
+
+        /* Data Tables */
+        .table-responsive {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        th {
+            background-color: #f8fafc;
+            color: var(--text-muted);
+            font-weight: 600;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        /* Status Badges */
+        .badge {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .badge-normal {
+            background-color: var(--success-bg);
+            color: var(--success-text);
+        }
+
+        .badge-na {
+            color: var(--text-muted);
+        }
+
+        /* Glossary / Key Terms */
+        .terms-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 10px;
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+
+        .terms-grid p {
+            margin: 0;
+        }
+
+        .terms-grid strong {
+            color: var(--primary-color);
+        }
+
+        @media (max-width: 768px) {
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+            .info-list li {
+                flex-direction: column;
+            }
+            .info-list strong {
+                width: auto;
+                margin-bottom: 2px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="portal-header">
+        <div class="logo-container">
+            <img src="0decf57b-bb41-431c-bfd0-b0fb20003d64.jpeg" alt="Metroplex Medical Centres Logo">
+        </div>
+        <div class="portal-title">Secure Patient Portal</div>
+    </header>
+
+    <div class="container">
+        <div class="report-header">
+            <h1>Laboratory Report</h1>
+            <p style="color: #666; margin: 0;">Semen Analysis</p>
+        </div>
+
+        <div class="grid-2">
+            <div class="card">
+                <h3>Patient Information</h3>
+                <ul class="info-list">
+                    <li><strong>Patient Name:</strong> <span>Edward Vonjoe</span></li>
+                    <li><strong>Date of Birth:</strong> <span>February 15, 1995</span></li>
+                    <li><strong>Patient ID / MRN:</strong> <span>#987654321</span></li>
+                    <li><strong>Ordering Physician:</strong> <span>Keith Waguespack, MD</span></li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Specimen Information</h3>
+                <ul class="info-list">
+                    <li><strong>Date/Time of Collection:</strong> <span>May 9, 2026 at 2:34 PM</span></li>
+                    <li><strong>Date/Time of Receipt:</strong> <span>May 10, 2026 at 9:03 AM</span></li>
+                    <li><strong>Collection Site:</strong> <span><span class="checkbox">? On-Site</span> <span class="checkbox">? Home</span></span></li>
+                    <li><strong>Specimen Completeness:</strong> <span><span class="checkbox">? Complete</span> <span class="checkbox">? Incomplete/Partial Loss</span></span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Macroscopic Examination</h3>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Parameter</th>
+                            <th>Patient Result</th>
+                            <th>Reference Range (WHO 6th Edition)</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Liquefaction</strong></td>
+                            <td>25 minutes</td>
+                            <td>Complete within 60 minutes</td>
+                            <td><span class="badge badge-normal">Normal</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Viscosity</strong></td>
+                            <td>Normal</td>
+                            <td>Normal (Blunt droplet to &lt;2cm thread)</td>
+                            <td><span class="badge badge-normal">Normal</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Appearance</strong></td>
+                            <td>Opaque/Greyish</td>
+                            <td>Opaque/Greyish</td>
+                            <td><span class="badge badge-normal">Normal</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Volume</strong></td>
+                            <td>3.2 mL</td>
+                            <td>&ge; 1.4 mL</td>
+                            <td><span class="badge badge-normal">Normal</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>pH</strong></td>
+                            <td>7.8</td>
+                            <td>&ge; 7.2</td>
+                            <td><span class="badge badge-normal">Normal</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Microscopic Examination</h3>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Parameter</th>
+                            <th>Patient Result</th>
+                            <th>Reference Range (WHO 6th Edition)</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Sperm Concentration</strong></td>
+                            <td>55 million/mL</td>
+                            <td>&ge; 16 million/mL</td>
+                            <td><span class="badge badge-normal">Normal</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Total Sperm Count</strong></td>
+                            <td>154 million/ejaculate</td>
+                            <td>&ge; 39 million/ejaculate</td>
+                            <td><span class="badge badge-normal">Normal</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Total Motility (PR + NP)</strong></td>
+                            <td>60%</td>
+                            <td>&ge; 42%</td>
+                            <td><span class="badge badge-normal">Normal</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Progressive Motility (PR)</strong></td>
+                            <td>45%</td>
+                            <td>&ge; 30%</td>
+                            <td><span class="badge badge-normal">Normal</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Non-Progressive (NP)</strong></td>
+                            <td>15%</td>
+                            <td>N/A</td>
+                            <td><span class="badge-na">-</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Immotile</strong></td>
+                            <td>40%</td>
+                            <td>N/A</td>
+                            <td><span class="badge-na">-</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Morphology (Normal Forms)</strong></td>
+                            <td>6%</td>
+                            <td>&ge; 4%</td>
+                            <td><span class="badge badge-normal">Normal</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Vitality (Live Sperm)</strong></td>
+                            <td>75%</td>
+                            <td>&ge; 54%</td>
+                            <td><span class="badge badge-normal">Normal</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Round Cells/Leukocytes</strong></td>
+                            <td>&lt; 1 million/mL</td>
+                            <td>&lt; 1 million/mL</td>
+                            <td><span class="badge badge-normal">Normal</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Agglutination</strong></td>
+                            <td>None</td>
+                            <td>None</td>
+                            <td><span class="badge badge-normal">Normal</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="card" style="background-color: #f8fafc;">
+            <h3>Key Terms Explained</h3>
+            <div class="terms-grid">
+                <p><strong>Liquefaction:</strong> Semen is initially thick but should turn into a liquid within 15 to 60 minutes to allow sperm to swim freely.</p>
+                <p><strong>Progressive Motility (PR):</strong> The percentage of sperm moving actively in a straight line or large circle. This is critical for the sperm's ability to navigate the female reproductive tract.</p>
+                <p><strong>Morphology:</strong> The percentage of sperm that have a normal shape (a smooth, oval head and a single, long tail). The WHO criteria are very strict, meaning it is completely normal for a sample to have 90% or more "abnormally" shaped sperm.</p>
+                <p><strong>Vitality:</strong> Important if motility is very low, this test uses a dye to distinguish between live sperm that aren't moving and dead sperm.</p>
+                <p><strong>Leukocytes:</strong> White blood cells. High numbers (greater than 1 million/mL) can indicate an infection or inflammation.</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
